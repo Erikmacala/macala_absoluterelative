@@ -1,0 +1,96 @@
+.body{
+    margin:0;
+}
+
+
+.green-rectangle{
+    height: 100px;
+    width: 200px;
+    background-color: green;
+}
+
+.blue-rectangle{
+    height: 200px;
+    width: 400px;
+    background-color: blue;
+    position: relative;
+    margin-top: 64px;
+}
+
+.rectangle-container{
+    width: 50%;
+    margin: 0 auto;
+    position: relative;
+}
+
+.rectangle-pink{
+    height: 100px;
+    width: 200px;
+    background-color: pink;
+}
+.rectangle-teal{
+    height: 100px;
+    width: 200px;
+    background-color: teal;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+.rectangle-yellow{
+    height: 100px;
+    width: 200px;
+    background-color: yellow;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+}
+
+.red-circle{
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background-color: red;
+    left: 50%;
+    top: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+}
+
+.big-rectangle{
+    height: 250px;
+    width: 500px;
+    background-color: black;
+    color: white;
+    position:relative;
+}
+
+.fa{
+    border-radius: 50%;
+    padding: 12px;
+    font-size: 30px;
+    position: absolute;
+    color: white;
+}
+
+.fa-android{
+    top: 0;
+    left: 0;
+}
+
+.fa-bitcoin{
+    top: 0;
+    right: 0;
+}
+
+.fa-codiepie{
+    bottom: 0;
+    left: 0;
+}
+
+.fa-etsy{
+    bottom: 0;
+    right: 0;
+}
+
+
+
